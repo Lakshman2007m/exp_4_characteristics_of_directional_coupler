@@ -69,8 +69,7 @@ Directivity (dB) = P3-P4
 ---
 
 ## Observation
-
-*(Include your own calculation relevant to the experiment.)*
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-11 at 19 15 27" src="https://github.com/user-attachments/assets/b043d020-f0a5-4bf4-8f1b-6e751fd19a5a" />
 
 
 ## Precautions
@@ -82,5 +81,4 @@ Directivity (dB) = P3-P4
 ---
 
 ## Conclusion
-
-*(Write your own.)*
+Hence Directional coupler has been studied and the parameters are determined.
